@@ -1,0 +1,4 @@
+name=Hotbar Icon Guard
+id=HotbarIconGuard
+description=Tiny client-side safety patch for B42. Vanilla ISHotbar:render calls item:getTexture():getWidth() with no null check, so any item attached to the hotbar whose icon texture failed to load throws a Lua error EVERY render frame (flooding console, tanking FPS). This override null-checks the texture: a missing icon is simply skipped instead of crashing, and the offending item's full type is printed once to the console so the broken item/mod can be identified. Pure client UI patch, no gameplay change, safe to add/remove anytime.
+modversion=1.0.0
